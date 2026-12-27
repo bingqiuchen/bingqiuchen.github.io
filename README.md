@@ -16,6 +16,10 @@ Gaia DR4 XP 视差与定标后色余重建的太阳周围 5 kpc 三维尘埃密�
 
 打开 https://bingqiuchen.github.io/HR7_3D/ 。页面中可用鼠标旋转、缩放、切换高度范围和显示项。
 
+## 星表
+
+完整星表后续将上传至国家天文科学数据中心（NADC）：https://nadc.china-vo.org/ 。具体星表条目的链接待上传后补充。
+
 ## 说明
 
-本图由 Gaia DR4 恒星的视差和经 LAMOST 星对法色余定标的 XP 色余反演得到。生成文件是 `../HR7_native/public/index.html` 的直接副本。
+本图由 Gaia DR4 恒星的视差和经 LAMOST 星对法色余定标的 XP 色余反演得到。交互图是一个自包含 HTML 文件。
