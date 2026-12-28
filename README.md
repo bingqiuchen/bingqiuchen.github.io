@@ -1,26 +1,18 @@
-# 银河系三维尘埃密度图 · HR7 5 kpc
+# 3D Dust Density in the Milky Way
 
-Gaia DR4 XP 视差与定标后色余重建的太阳周围 5 kpc 三维尘埃密度图。
+[Explore the interactive map](https://bingqiuchen.github.io/GDR4_XP3D/) · [Home](https://bingqiuchen.github.io/)
 
-- **交互式三维图：** https://bingqiuchen.github.io/GDR4_XP3D/
-- **主页：** https://bingqiuchen.github.io/
+The map shows dust within 5 kpc of the Sun. It traces dust density with differential reddening inferred from Gaia DR4 parallaxes and XP reddenings calibrated against LAMOST star-pair measurements.
 
-## 文件结构
+Select a radius of 1, 2, or 5 kpc. Drag to rotate, scroll to zoom, and hover over a point to inspect its coordinates, density, and conditional uncertainty. Use the distance and height controls to isolate a region. The 1 kpc view includes optional labels for Taurus, Ophiuchus, and Orion A.
 
-- `GDR4_XP3D/index.html`：完整的交互式三维图。单个自包含 HTML，约 10.7 MB；数据、样式和 JavaScript 均已内嵌，不加载外部 CDN、字体、图片或网络接口。
-- `HR7_3D/index.html`：旧路径的轻量重定向页，会把访问者带到新的交互图地址。
-- `index.html`：指向交互图的主页入口。
-- `before_HR7_3D.html`：此前 GitHub Pages 的 Hello World 占位页备份。
-- `.nojekyll`：让 GitHub Pages 原样提供该大型静态 HTML 文件，避免不必要的 Jekyll 处理。
+## Files
 
-## 使用
+- `GDR4_XP3D/index.html` contains the complete viewer, including the data, styles, and JavaScript. Download the file and open it in a browser to use the map offline.
+- `index.html` links to the viewer.
+- `HR7_3D/index.html` redirects visitors from the previous address.
+- `.nojekyll` lets GitHub Pages serve the static files directly.
 
-打开 https://bingqiuchen.github.io/GDR4_XP3D/ 。页面中可用鼠标旋转、缩放、切换高度范围和显示项。
+## Data
 
-## 星表
-
-完整星表后续将上传至国家天文科学数据中心（NADC）：https://nadc.china-vo.org/ 。具体星表条目的链接待上传后补充。
-
-## 说明
-
-本图由 Gaia DR4 恒星的视差和经 LAMOST 星对法色余定标的 XP 色余反演得到。交互图是一个自包含 HTML 文件。
+The interactive map uses a subsample for visualization. The full density and cumulative reddening tables are intended for release through the [National Astronomical Data Center](https://nadc.china-vo.org/res/r101967/).
